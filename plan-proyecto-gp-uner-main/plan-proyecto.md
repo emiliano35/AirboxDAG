@@ -1,4 +1,4 @@
-# 📄 Plan de Proyecto — [Nombre del Proyecto]
+# 📄 Plan de Proyecto — [AirDEG]
 
 > **Versión:** 1.0 · **Fecha:** [COMPLETAR] · **Estado:** En elaboración
 > **Cátedra:** Gestión de Proyectos · FIUNER · 2026 · **Grupo:** [COMPLETAR]
